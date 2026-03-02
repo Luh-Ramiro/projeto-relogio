@@ -1,0 +1,37 @@
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('https://images.pexels.com/photos/982300/pexels-photo-982300.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.relogio span {
+    font-size: 100px; 
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); 
+}
+
+
+.relogio {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 250px; 
+    width: 650px;  
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.8);
+}
+
+.relogio .tempo {
+    font-size: 18px; 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
